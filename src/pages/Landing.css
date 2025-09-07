@@ -1,0 +1,20 @@
+#bg1{
+     background-image: url('https://www.shutterstock.com/image-photo/successful-job-interview-boss-employee-260nw-485076070.jpg');
+     height: 600px;
+     width: 100%;
+     background-size: cover;
+     background-attachment: fixed;
+     background-position: top;
+}
+
+.innerBox{
+    background-color: rgba(245, 245, 220, 0.411);
+} 
+#bg2{
+    background-image: url('https://freedesignfile.com/upload/2017/06/Job-interview-resume-HD-picture.jpg');
+    height: 600px;
+     width: 100%;
+     background-size: cover;
+     background-attachment: fixed;
+     
+}
